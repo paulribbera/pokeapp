@@ -6,6 +6,20 @@ export type PokemonRarity =
   | 'legendary'
   | 'mythical';
 
+export type PokemonMoveMethod =
+  | 'level-up'
+  | 'machine'
+  | 'tutor'
+  | 'egg'
+  | 'other';
+
+export interface PokemonMoveEntry {
+  slug: string;
+  nameEs: string;
+  method: PokemonMoveMethod;
+  level: number;
+}
+
 export interface PokemonCatalog {
   id: number;
   slug: string;
@@ -38,4 +52,6 @@ export interface PokemonCatalog {
   sprite_artwork: string | null;
   cry_url: string | null;
   generation: number;
+  generations?: string[];
+  moves?: PokemonMoveEntry[];
 }

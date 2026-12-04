@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "db:migrate": "tsx scripts/run-migration.ts",
-    "db:seed": "tsx scripts/seed-kanto.ts"
+    "db:seed": "tsx scripts/seed-kanto.ts",
+    "db:seed:details": "tsx scripts/seed-pokedex-details.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
