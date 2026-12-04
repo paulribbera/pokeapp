@@ -1,0 +1,22 @@
+# Dependencias y builds (Node / Next.js / Vercel)
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variables de entorno y secretos (nunca subir a GitHub)
+.env
+.env.*
+!.env.example
+
+# Archivos temporales locales de Supabase CLI
+supabase/.branches
+supabase/.temp
+
+# Memoria privada de prompts, respuestas y notas confidenciales
+MEMORIA_IA.md
+.ai/
