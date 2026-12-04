@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTrainer } from '@/components/providers/TrainerProvider';
 import {
   formatHeightMeters,
   formatWeightKg,
@@ -15,6 +16,9 @@ interface PokedexCardProps {
 
 export function PokedexCard({ pokemon, onSelect }: PokedexCardProps) {
   const paddedId = String(pokemon.id).padStart(3, '0');
+  const { trainer } = useTrainer();
+  const caught = trainer.unlockedPokemonIds.includes(pokemon.id);
+  const shiny = trainer.shinyPokemonIds.includes(pokemon.id);
 
   return (
     <button
@@ -24,8 +28,23 @@ export function PokedexCard({ pokemon, onSelect }: PokedexCardProps) {
     >
       <div className="flex w-full items-start justify-between gap-3">
         <div className="min-w-0">
-          <span className="font-pixel text-[11px] text-ink-muted">
-            #{paddedId}
+          <span className="flex items-center gap-1.5">
+            <span className="font-pixel text-[11px] text-ink-muted">
+              #{paddedId}
+            </span>
+            {caught && (
+              <span
+                title="Lo tienes en tu colección"
+                className="rounded-md bg-poke-emerald/15 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300"
+              >
+                Capturado
+              </span>
+            )}
+            {shiny && (
+              <span title="Tienes su versión shiny" className="text-xs">
+                ✨
+              </span>
+            )}
           </span>
           <h2 className="mt-0.5 truncate text-lg font-extrabold text-ink group-hover:text-poke-red">
             {pokemon.name}

@@ -46,8 +46,7 @@ export const APP_NAVIGATION: NavItem[] = [
     shortLabel: 'Jugar',
     description: 'PokéWordle, siluetas, estadísticas y retos de gimnasio.',
     icon: 'gamepad',
-    available: false,
-    badge: 'Pronto',
+    available: true,
     children: [
       {
         id: 'pokewordle',
@@ -56,8 +55,8 @@ export const APP_NAVIGATION: NavItem[] = [
         shortLabel: 'Wordle',
         description: 'Adivina el Pokémon secreto de Kanto por sus pistas.',
         icon: 'gamepad',
-        available: false,
-        badge: 'Pronto',
+        available: true,
+        badge: 'Diario',
       },
       {
         id: 'quien-es',
@@ -98,8 +97,8 @@ export const APP_NAVIGATION: NavItem[] = [
     shortLabel: 'Ruleta',
     description: 'Usa tus tiradas o Pokécuartos para desbloquear Pokémon.',
     icon: 'roulette',
-    available: false,
-    badge: 'Pronto',
+    available: true,
+    badge: 'Nuevo',
   },
   {
     id: 'mochila',

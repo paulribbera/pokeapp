@@ -47,6 +47,9 @@ function readTrainerSnapshot(): TrainerState {
       unlockedPokemonIds: Array.isArray(parsed.unlockedPokemonIds)
         ? parsed.unlockedPokemonIds
         : [],
+      shinyPokemonIds: Array.isArray(parsed.shinyPokemonIds)
+        ? parsed.shinyPokemonIds
+        : [],
       badges: Array.isArray(parsed.badges) ? parsed.badges : [],
     };
     return cachedParsed;
