@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-app: #f6f7fb;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eef1f7;
+  --border-subtle: #e2e7f0;
+  --text-primary: #111827;
+  --text-secondary: #526077;
+  --accent-red: #e3350d;
+  --accent-red-soft: rgba(227, 53, 13, 0.1);
+  --accent-blue: #2563eb;
+  --accent-gold: #eab308;
+  --accent-emerald: #10b981;
+}
+
+.dark {
+  --bg-app: #0b101b;
+  --bg-surface: #121a2b;
+  --bg-surface-muted: #1a243b;
+  --border-subtle: #253351;
+  --text-primary: #f3f6fc;
+  --text-secondary: #98a6c0;
+  --accent-red: #ff4d2e;
+  --accent-red-soft: rgba(255, 77, 46, 0.14);
+  --accent-blue: #60a5fa;
+  --accent-gold: #facc15;
+  --accent-emerald: #34d399;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-app: var(--bg-app);
+  --color-surface: var(--bg-surface);
+  --color-surface-muted: var(--bg-surface-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-poke-red: var(--accent-red);
+  --color-poke-red-soft: var(--accent-red-soft);
+  --color-poke-blue: var(--accent-blue);
+  --color-poke-gold: var(--accent-gold);
+  --color-poke-emerald: var(--accent-emerald);
+  --font-sans: var(--font-jakarta);
   --font-mono: var(--font-geist-mono);
+  --font-pixel: var(--font-silkscreen);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
