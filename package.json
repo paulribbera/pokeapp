@@ -9,7 +9,8 @@
     "lint": "eslint",
     "db:migrate": "tsx scripts/run-migration.ts",
     "db:seed": "tsx scripts/seed-kanto.ts",
-    "db:seed:details": "tsx scripts/seed-pokedex-details.ts"
+    "db:seed:details": "tsx scripts/seed-pokedex-details.ts",
+    "assets:backdrops": "tsx scripts/build-kanto-backdrops.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -28,6 +29,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5"

@@ -23,7 +23,7 @@ export function PageContainer({
 }: PageContainerProps) {
   return (
     <div className={`mx-auto w-full space-y-6 ${WIDTH_CLASS[maxWidth]}`}>
-      <section className="flex flex-col gap-4 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between">
+      <section className="flex flex-col gap-4 rounded-2xl border border-border-subtle bg-surface/90 p-5 shadow-xs backdrop-blur-md sm:flex-row sm:items-end sm:justify-between">
         <div className="space-y-1.5">
           {badge && (
             <span className="inline-flex items-center rounded-lg bg-poke-red-soft px-2.5 py-1 font-pixel text-[10px] tracking-wider text-poke-red uppercase">

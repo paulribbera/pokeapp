@@ -1,3 +1,5 @@
+import { LEGAL_PAGES } from './legal';
+
 export type NavIconId =
   | 'home'
   | 'pokedex'
@@ -127,6 +129,13 @@ export function getBreadcrumbsForPath(pathname: string): BreadcrumbItem[] {
   }
 
   const crumbs: BreadcrumbItem[] = [{ label: 'Inicio', href: '/' }];
+
+  if (pathname === '/legal' || pathname.startsWith('/legal/')) {
+    crumbs.push({ label: 'Legal', href: '/legal' });
+    const page = LEGAL_PAGES.find((p) => p.href === pathname);
+    if (page) crumbs.push({ label: page.label, href: page.href });
+    return crumbs;
+  }
 
   for (const item of APP_NAVIGATION) {
     if (item.href !== '/' && isNavItemActive(pathname, item.href)) {

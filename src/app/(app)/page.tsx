@@ -64,7 +64,7 @@ export default function HomePage() {
 
       {/* Módulos de la aplicación desde el registro centralizado */}
       <section className="space-y-3">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between rounded-xl border border-border-subtle bg-surface/90 px-4 py-2.5 backdrop-blur-md">
           <h2 className="text-sm font-bold tracking-wide text-ink-muted uppercase">
             Módulos de PokéApp
           </h2>
@@ -79,7 +79,7 @@ export default function HomePage() {
               return (
                 <div
                   key={section.id}
-                  className="flex flex-col justify-between rounded-2xl border border-dashed border-border-subtle bg-surface/60 p-5 opacity-80"
+                  className="flex flex-col justify-between rounded-2xl border border-dashed border-border-subtle bg-surface/90 p-5 backdrop-blur-md"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3">

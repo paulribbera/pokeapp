@@ -20,7 +20,7 @@ export function Sidebar({ collapsed, onToggleCollapse }: SidebarProps) {
   return (
     <aside
       aria-label="Navegación principal"
-      className={`hidden lg:flex lg:flex-col lg:shrink-0 border-r border-border-subtle bg-surface transition-[width] duration-200 ${
+      className={`hidden lg:flex lg:flex-col lg:shrink-0 border-r border-border-subtle bg-surface/90 backdrop-blur-md transition-[width] duration-200 ${
         collapsed ? 'lg:w-20' : 'lg:w-64'
       }`}
     >

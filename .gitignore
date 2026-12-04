@@ -20,3 +20,9 @@ supabase/.temp
 # Memoria privada de prompts, respuestas y notas confidenciales
 MEMORIA_IA.md
 .ai/
+
+# Caché local de sprites descargados por scripts
+.cache/
+
+# Capturas de referencia de otras webs (no subir)
+images-ref/
